@@ -6,7 +6,7 @@ To contribute back to snowplow, using [sparse checkouts](http://jasonkarns.com/b
 
 ## Where to PR
 
-We manage different apps under different branches. Basically the grammar is "#{app_name}-master" for branches that will be deployed.
+We manage different apps under different branches. Basically the grammar is `"#{app_name}-master"` for branches that will be deployed.
 
 - `scala-kinesis-enrich-master`
 - `scala-stream-collector-master`
