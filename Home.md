@@ -1,20 +1,20 @@
-Welcome to **Snowplow** - the open-source, web-scale analytics platform powered by [Hadoop][hadoop], [Hive][hive] and [Redshift][redshift].
+# Snowplow at Artsy
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the Snowplow project. If this is your first time hearing about Snowplow, we recommend starting with the [Snowplow website][website].
+A consolidated events stream in several apps.
 
-## Quick navigation
+See official snowplow wiki [here](https://github.com/snowplow/snowplow/wiki)
 
-| About Snowplow             | Project & Community              | Setup Guide          | Technical Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About Snowplow|Snowplow-overview]] | [[Project & Community|Snowplow-project-and-community]]       | [[Setup Guide|Setting-up-Snowplow]] | [[Technical Documentation|Snowplow-technical-documentation]]|
-| Introducing Snowplow - why we built it and what it does | About the open-source project, our community and how to contribute | A step-by-step guide to running Snowplow | Detailed technical documentation on Snowplow and its five sub-systems |
+## The flow
 
-## Questions or need help?
+1. Tracker (embedded JS/Ruby code)
+2. Collector (scala web process on heroku)
+3. Enricher (scala worker on heroku)
+4. Storage (java worker on heroku)
 
-Check out our [[Talk to us]] page for different ways of getting in touch.
+See more details under About the flow
 
-[website]: http://snowplowanalytics.com
-[hadoop]: http://hadoop.apache.org/
-[hive]: http://hive.apache.org/
-[redshift]: http://aws.amazon.com/redshift/
+## A note on repo organization
+
+Unfortunately, the [official snowplow source repo](https://github.com/snowplow/snowplow) contains many (>20) deployable apps, breaking heroku's 1-repo-1-app paradigm. For this reason, source management can be complicated.
+
+Please see the Development and Deployment sections
