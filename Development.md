@@ -2,7 +2,21 @@
 
 ## Local tips
 
+### Sparse Checkout
+
 To contribute back to snowplow, using [sparse checkouts](http://jasonkarns.com/blog/subdirectory-checkouts-with-git-sparse-checkout/) is convenient. This will let you only copy the directory/app within snowplow to your local machine.
+
+For example, to do a sparse checkout of the `scala-common-enrich` library section of snowplow:
+
+```
+mkdir snowplow-scala-common-enrich
+cd snowplow-scala-common-enrich
+git init
+git remote add upstream -f git@github.com:artsy/snowplow.git
+# the directory of the app we want to work on
+echo 3-enrich/scala-common-enrich/ >> .git/info/sparse-checkout
+git pull upstream master
+```
 
 ## Where to PR
 
