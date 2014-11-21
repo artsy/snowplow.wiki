@@ -2,7 +2,7 @@
 
 A consolidated events stream in several apps.
 
-See official snowplow wiki [here](https://github.com/snowplow/snowplow/wiki)
+Note the 'Artsy Snowplow' sidebar on the right below the 'Pages' sidebar. See official snowplow wiki [here](https://github.com/snowplow/snowplow/wiki)
 
 ## The flow
 
