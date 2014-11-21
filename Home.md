@@ -2,6 +2,8 @@
 
 A consolidated events stream in several apps.
 
+If you are looking for information on how to consume the event stream, please see [the resistance wiki](https://github.com/artsy/resistance/wiki/Reading-from-Snowplow).
+
 Note the 'Artsy Snowplow' sidebar on the right below the 'Pages' sidebar. See official snowplow wiki [here](https://github.com/snowplow/snowplow/wiki)
 
 ## The flow
