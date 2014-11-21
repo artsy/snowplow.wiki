@@ -15,6 +15,6 @@ See more details under About the flow
 
 ## A note on repo organization
 
-Unfortunately, the [official snowplow source repo](https://github.com/snowplow/snowplow) contains many (>20) deployable apps, breaking heroku's 1-repo-1-app paradigm. For this reason, source management can be complicated.
+The [official snowplow source repo](https://github.com/snowplow/snowplow) contains many (>20) deployable apps, breaking heroku's 1-repo-1-app paradigm. For this reason, source management can be complicated.
 
 Please see the Development and Deployment sections
