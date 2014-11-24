@@ -20,9 +20,9 @@ git pull upstream master
 
 ## Where to PR
 
-We manage different apps under different branches. Basically the grammar is `"#{app_name}-master"` for branches that will be deployed.
+We manage different apps under different branches. Basically the grammar is `"#{app_name}-master"` for branches that should be deployed.
 
 - `scala-kinesis-enrich-master`
 - `scala-stream-collector-master`
 - `kinesis-redshift-sink-master`
-- `scala-common-enrich-master`
+- [`scala-common-enrich-master`](https://github.com/artsy/snowplow/tree/scala-common-enrich-master)
