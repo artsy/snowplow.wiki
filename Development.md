@@ -2,6 +2,17 @@
 
 ## Local tips
 
+### Ignore
+
+Always ignore the fluke `java.lang.OutOfMemoryError` that crops up on almost every clean compile.
+
+```
+sbt appears to be exiting abnormally.
+  The log file for this session is at /var/folders/sz/v9p5w7d912182q3mtj_gy_j40000gp/T/sbt2209070525300680691.log
+Exception in thread "main"
+Exception: java.lang.OutOfMemoryError thrown from the UncaughtExceptionHandler in thread "main"
+```
+
 ### Sparse Checkout
 
 To contribute back to snowplow, using [sparse checkouts](http://jasonkarns.com/blog/subdirectory-checkouts-with-git-sparse-checkout/) is convenient. This will let you only copy the directory/app within snowplow to your local machine.
