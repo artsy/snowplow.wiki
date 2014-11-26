@@ -6,14 +6,14 @@ If you are looking for information on how to consume the event stream, please se
 
 Note the 'Artsy Snowplow' sidebar on the right below the 'Pages' sidebar. See official snowplow wiki [here](https://github.com/snowplow/snowplow/wiki)
 
-## The flow
+## The events flow
 
 1. Tracker (embedded JS/Ruby code)
 2. Collector (scala web process on heroku)
 3. Enricher (scala worker on heroku)
 4. Storage (java worker on heroku)
 
-See more details under About the flow
+Read more under "About the flow"
 
 ## A note on repo organization
 
