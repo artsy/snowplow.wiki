@@ -1,6 +1,14 @@
 ## Local tips
 
-### Ignore
+### Organization
+
+A way to keep the different apps separate with the utmost clarity is to create totally separate directories for different apps, and then clone/sparse-checkout the particular branch into that directory.
+
+For example, keep a local directory called `snowplow-scala-kinesis-enrich` in which the `scala-kinesis-enrich-master` branch is cloned into, and a separate local directory called `snowplow-scala-common-enrich` in which the `scala-common-enrich-master` branch is cloned into.
+
+The branches after all, should be treated as completely separate entities.
+
+### Ignore `java.lang.OutOfMemoryError`
 
 Always ignore the fluke `java.lang.OutOfMemoryError` that crops up on almost every clean compile.
 
@@ -24,8 +32,11 @@ git init
 git remote add upstream -f git@github.com:artsy/snowplow.git
 # the directory of the app we want to work on
 echo 3-enrich/scala-common-enrich/ >> .git/info/sparse-checkout
-git pull upstream master
+echo makefile >> .git/info/sparse-checkout
+git pull upstream scala-common-enrich-master
 ```
+
+**Don't forget** the `makefile`!
 
 ## Where to PR
 
