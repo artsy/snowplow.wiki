@@ -1,5 +1,7 @@
 # Artsy Snowplow
-* [Home][home]
+* [General][home]
+  * [App List][app_list]
+  * [Repo Organization][repo_org]
 * [About the flow][details]
 * [Development][development]
   * [Where to PR][pr_lite]
@@ -14,3 +16,5 @@
 [deploy]: https://github.com/artsy/snowplow/wiki/Deployment
 [appendix]: https://github.com/artsy/snowplow/wiki/Appendix
 [details]: https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail
+[repo_org]: https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization
+[app_list]: https://github.com/artsy/snowplow/wiki#the-apps-we-use
