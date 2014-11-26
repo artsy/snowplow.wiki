@@ -1,9 +1,9 @@
 # Artsy Snowplow
 * [Home][home]
+* [About the flow][details]
 * [Development][development]
   * [Where to PR][pr_lite]
 * [Deployment][deploy]
-* About the flow
 * Superfluous Information
   * [Appendix][appendix]
 
@@ -13,3 +13,4 @@
 [pr_lite]: https://github.com/artsy/snowplow/wiki/Development#where-to-pr
 [deploy]: https://github.com/artsy/snowplow/wiki/Deployment
 [appendix]: https://github.com/artsy/snowplow/wiki/Appendix
+[details]: https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail
