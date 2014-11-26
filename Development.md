@@ -1,5 +1,3 @@
-# Development
-
 ## Local tips
 
 ### Ignore
