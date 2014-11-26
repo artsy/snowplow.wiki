@@ -7,3 +7,4 @@
 [home]: https://github.com/artsy/snowplow/wiki
 [development]: https://github.com/artsy/snowplow/wiki/Development
 [pr_lite]: https://github.com/artsy/snowplow/wiki/Development#where-to-pr
+[deploy]: https://github.com/artsy/snowplow/wiki/Deployment
