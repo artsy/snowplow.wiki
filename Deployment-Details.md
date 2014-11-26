@@ -8,7 +8,7 @@ The process here is to push a `*.jar` to the OSS Sonatype maven repository, sign
 
 Sonatype signs packages to ensure the package you download from its central repository is the same as the one uploaded to it, and has not been tampered with.
 
-### Set up gpg for pgp
+### Set up gpg for pgp (one time)
 
 pgp is an encryption program, the [sbt plugin for pgp signing](http://www.scala-sbt.org/release/docs/Using-Sonatype.html) uses Gnu Privacy Guard (gpg), an OpenPGP-compliant program, under the hood.
 
@@ -21,7 +21,7 @@ gpg --import artsyit_sonatype_public.key
 gpg --allow-secret-key-import --import artsyit_sonatype_private.key
 ```
 
-### sbt setup
+### sbt setup (one time)
 
 Assuming your code is able to compile to jar successfully after a `sbt clean package`, you will need to make two files to store credentials before publishing.
 
@@ -31,7 +31,7 @@ First, add the passphrase for the private key we just imported, create the file 
 pgpPassphrase := Some(Array('p', 'a', 's', 's', 'w', 'o', 'r', 'd'))
 ```
 
-Substituting the `Passphrase` in 1Password under "gpg key sonatype snowplow".
+Substituting the `Passphrase` in 1Password under "gpg key sonatype snowplow" for the array of characters show here.
 
 Next, create the file `~/.sbt/0.13/sonatype.sbt` and type (without a new line at the bottom):
 
