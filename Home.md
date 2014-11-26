@@ -9,11 +9,9 @@ Note the 'Artsy Snowplow' sidebar on the right below the 'Pages' sidebar. See of
 ## The Apps we use
 
 ---
+    **Note:** You will only find a deployable version of each app on its own app-specific branch. The name of this branch is `"#{app_name}-master"` (Ex: `scala-stream-collector-master`). See [below](https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization) for why.
 
-**Note:** You will only find a deployable version of each app on its own app-specific branch. The name of this branch is `"#{app_name}-master"` (Ex: `scala-stream-collector-master`). See [below](https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization) for why.
-
-The changes to the apps here cannot be found in the [snowplow/snowplow][ss] master branch. Some of these changes are frozen in [PRs to snowplow master](https://github.com/snowplow/snowplow/pulls) (as of the time of this wiki's writing).
-
+    The changes to the apps here cannot be found in the [snowplow/snowplow][ss] master branch. Some of these changes are frozen in [PRs to snowplow master](https://github.com/snowplow/snowplow/pulls) (as of the time of this wiki's writing).
 ---
 
 1. Tracker (embedded JS/Ruby code)
