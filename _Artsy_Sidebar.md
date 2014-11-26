@@ -6,6 +6,7 @@
 * [Development][development]
   * [Where to PR][pr_lite]
 * [Deployment][deploy]
+  * [In detail][deploy_details]
 * Superfluous Information
   * [Appendix][appendix]
 
@@ -18,3 +19,4 @@
 [details]: https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail
 [repo_org]: https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization
 [app_list]: https://github.com/artsy/snowplow/wiki#the-apps-we-use
+[deploy_details]: https://github.com/artsy/snowplow/wiki/Deployment-Details
