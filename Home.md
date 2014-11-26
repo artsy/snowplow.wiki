@@ -29,7 +29,7 @@ Note the 'Artsy Snowplow' sidebar on the right below the 'Pages' sidebar. See of
 4. Storage (java worker on heroku)
   - specifically `kinesis-redshift-sink`
 
-Read more under "About the flow"
+Read more under ["About the flow"](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail)
 
 ## A note on repo organization
 
