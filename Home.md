@@ -35,6 +35,14 @@ Read more under ["About the flow"](https://github.com/artsy/snowplow/wiki/The-Ev
 
 The [official snowplow source repo][ss] contains many (>20) deployable apps, breaking heroku's 1-repo-1-app paradigm. For this reason, source management can be complicated.
 
-Please see the Development and Deployment sections
+Our solution is to create a unique branch for each deployable app, creating a `make deploy` for its deployment.
+
+Please see the Development and Deployment sections for more details, but keep in mind:
+
+The branches for different apps are completely separate, and will not be merged together in this repository. The commit history of each app is completely unrelated, and occasionally at a completely different point in time. The practices set up in this wiki are meant to work around the difficulties introduced by disparate apps being grouped in the same repository.
+
+We have chosen not to break up the single snowplow repo of a collection of apps, into multiple repos each with one app, in order to stick with the [snowplow community][ss], and to be able to push/pull commits if necessary.
+
+Suggestions for improvements are welcome!
 
 [ss]: https://github.com/snowplow/snowplow
