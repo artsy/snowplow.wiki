@@ -18,10 +18,15 @@ These are names the snowplow org gives to the apps+library we use. To see what t
 
 ### Where the source code lives by **github branch name**
 
-- `scala-stream-collector-master`
-- `scala-kinesis-enrich-master`
-- `scala-common-enrich-master` (library not an app)
-- `kinesis-redshift-sink-master`
+[We manage different apps under different branches.](https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization)
+
+Basically the grammar is `"#{app_name}-master"` for branches that will be deployed. This is where you should PR.
+
+- [`scala-stream-collector-master`](https://github.com/artsy/snowplow/tree/scala-stream-collector-master)
+- [`scala-kinesis-enrich-master`](https://github.com/artsy/snowplow/tree/scala-kinesis-enrich-master)
+- [`scala-common-enrich-master`](https://github.com/artsy/snowplow/tree/scala-common-enrich-master) (library not an app)
+- [`kinesis-redshift-sink-master`](https://github.com/artsy/snowplow/tree/kinesis-redshift-sink-master)
+
 
 ### Where the source code lives by **heroku app name**
 
