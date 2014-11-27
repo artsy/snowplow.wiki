@@ -44,5 +44,5 @@ We manage different apps under different branches. Basically the grammar is `"#{
 
 - [`scala-kinesis-enrich-master`](https://github.com/artsy/snowplow/tree/scala-kinesis-enrich-master)
 - `scala-stream-collector-master`
-- `kinesis-redshift-sink-master`
+- [`kinesis-redshift-sink-master`](https://github.com/artsy/snowplow/tree/kinesis-redshift-sink-master)
 - [`scala-common-enrich-master`](https://github.com/artsy/snowplow/tree/scala-common-enrich-master)
