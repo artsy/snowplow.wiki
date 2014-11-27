@@ -49,6 +49,6 @@ Here is a list of the four main concepts with reference to the particular apps w
 4. Storage (java worker on heroku)
   - specifically `kinesis-redshift-sink`
 
-Next, read more under ["About the flow"](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail)
+Wondering what these apps do? Read ["About the flow"](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail).
 
 [ss]: https://github.com/snowplow/snowplow
