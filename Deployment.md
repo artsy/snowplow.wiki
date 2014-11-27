@@ -7,8 +7,9 @@ Additional deployment details can be found [here](https://github.com/artsy/snowp
 Since different apps are managed under different branches ([more info](https://github.com/artsy/snowplow/wiki#the-apps-we-use)), each branch has its own `deploy` task in a makefile at the repo root of the branch. Generally, just run `make deploy`. See below:
 
 - [`scala-kinesis-enrich-master`](https://github.com/artsy/snowplow/tree/scala-common-enrich-master)
-  - run `make APP=snowplow-scala-kinesis-enrich deploy` to push this to a heroku app. The Procfile declares a worker on heroku.
-- `scala-stream-collector-master`
+  - run `make deploy` to push this to a heroku app. The Procfile declares a worker on heroku.
+- [`scala-stream-collector-master`](https://github.com/artsy/snowplow/tree/scala-stream-collector-master)
+  - run `make deploy` to push this to a heroku app. The Procfile declares a web process on heroku.
 - [`kinesis-redshift-sink-master`](https://github.com/artsy/snowplow/tree/kinesis-redshift-sink-master)
   - run `make deploy` to push this to a heroku app. The Procfile declares a worker on heroku.
 - [`scala-common-enrich-master`](https://github.com/artsy/snowplow/tree/scala-common-enrich-master)
