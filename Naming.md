@@ -34,3 +34,11 @@ These are names the snowplow org gives to the apps+library we use. To see what t
 #### `scala-enrich-common` exception
 
 This code is hosted in a maven repository on Sonatype, [read more about its deployment here](https://github.com/artsy/snowplow/wiki/Deployment-Details).
+
+### Environment variables
+
+You'll notice in the myconf.conf files across the apps that there are env variables referenced with the ${NAME} syntax. The input/output variables like the names of where events go to/from are described in [The Event Flow in Detail](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail).
+
+These variables are names of Kinesis streams, s3 buckets, and the redshift endpoint/table.
+
+IAM AWS credentials should be used.
