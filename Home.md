@@ -30,7 +30,9 @@ Confused about naming? See the [page about Naming](https://github.com/artsy/snow
 
 > **Note:** The changes to the apps here cannot be found in the [snowplow/snowplow][ss]
 > master branch. Some of these changes are frozen in [PRs to snowplow master](https://github.com/snowplow/snowplow/pulls)
-> (as of the time of this wiki's writing).
+> (as of the time of this wiki's writing). Some of these changes are too custom to PR back
+> to the snowplow org since they make assumptions about deployment to heroku or about
+> our particular schema for events
 
 ---
 
