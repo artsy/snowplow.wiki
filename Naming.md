@@ -1,0 +1,36 @@
+There are 4 deployable apps we use in snowplow as of Nov 27 2014, so naming can get confusing! Here is a guide to how things are named, and what things have names.
+
+### What we deploy
+
+These are names the snowplow org gives to the apps+library we use. To see what they do, [read about the event flow](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail).
+
+- `scala-stream-collector`
+- `scala-kinesis-enrich`
+- `scala-common-enrich` (library not an app)
+- `kinesis-redshift-sink`
+
+### Where the source code lives by **folder**
+
+- `2-collectors/scala-stream-collector`
+- `3-enrich/scala-kinesis-enrich`
+- `3-enrich/scala-common-enrich` (library not an app)
+- `4-storage/kinesis-redshift-sink`
+
+### Where the source code lives by **github branch name**
+
+- `scala-stream-collector-master`
+- `scala-kinesis-enrich-master`
+- `scala-common-enrich-master` (library not an app)
+- `kinesis-redshift-sink-master`
+
+### Where the source code lives by **heroku app name**
+
+- `snowplow-stream-collector`
+  - **YES**, this name should be changed to `snowplow-scala-stream-collector` to be in line with the other naming schemes
+- `snowplow-scala-kinesis-enrich`
+- The `scala-enrich-common` library is **not** on heroku
+- `snowplow-kinesis-redshift-sink`
+
+#### `scala-enrich-common` exception
+
+This code is hosted in a maven repository on Sonatype, [read more about its deployment here](https://github.com/artsy/snowplow/wiki/Deployment-Details).
