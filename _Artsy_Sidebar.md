@@ -1,6 +1,7 @@
 # Artsy Snowplow
 * [General][home]
   * [App List][app_list]
+  * [Naming][naming]
   * [Repo Organization][repo_org]
 * [About the flow][details]
 * [Development][development]
@@ -20,3 +21,4 @@
 [repo_org]: https://github.com/artsy/snowplow/wiki#a-note-on-repo-organization
 [app_list]: https://github.com/artsy/snowplow/wiki#the-apps-we-use
 [deploy_details]: https://github.com/artsy/snowplow/wiki/Deployment-Details
+[naming]: https://github.com/artsy/snowplow/wiki/Naming
