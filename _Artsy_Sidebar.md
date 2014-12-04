@@ -7,7 +7,7 @@
 * [Development][development]
   * [`scala-common-enrich` specifically][loc_lib]
   * [ENV vars][env]
-  * [Where to PR][pr_lite]
+  * [Where to PR\Pull from][pr_lite]
 * [Deployment][deploy]
   * [In detail][deploy_details]
 * Superfluous Information
