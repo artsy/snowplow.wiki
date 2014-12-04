@@ -10,7 +10,9 @@ The branches after all, should be treated as completely separate entities.
 
 ### Ignore `java.lang.OutOfMemoryError`
 
-Always ignore the fluke `java.lang.OutOfMemoryError` that crops up on almost every clean compile.
+Always ignore the fluke `java.lang.OutOfMemoryError: PermGen space` that crops up on almost every clean compile.
+
+Errors like this one too:
 
 ```
 sbt appears to be exiting abnormally.
