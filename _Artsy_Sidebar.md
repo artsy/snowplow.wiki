@@ -5,6 +5,7 @@
   * [Repo Organization][repo_org]
 * [About the flow][details]
 * [Development][development]
+  * [`scala-common-enrich` specifically][loc_lib]
   * [ENV vars][env]
   * [Where to PR][pr_lite]
 * [Deployment][deploy]
@@ -24,3 +25,4 @@
 [deploy_details]: https://github.com/artsy/snowplow/wiki/Deployment-Details
 [naming]: https://github.com/artsy/snowplow/wiki/Naming
 [env]: https://github.com/artsy/snowplow/wiki/Naming#environment-variables
+[loc_lib]: https://github.com/artsy/snowplow/wiki/scala-common-enrich-development
