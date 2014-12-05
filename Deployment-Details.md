@@ -23,9 +23,15 @@ gpg --allow-secret-key-import --import artsyit_sonatype_private.key
 
 ### sbt setup (one time)
 
-Assuming your code is able to compile to jar successfully after a `sbt clean package`, you will need to make two files to store credentials before publishing.
+Assuming your code is able to compile to jar successfully after a `sbt clean package`, you will need to make one file to add a plugin, and two files to store credentials, before publishing.
 
-First, add the passphrase for the private key we just imported, create the file `~/.sbt/0.13/pgp.sbt` and type (on a single line without a new line):
+First, add the plugin. Create the file `~/.sbt/0.13/plugins/gpg.sbt` and type (on a single line without a new line):
+
+```
+addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.3")
+```
+
+Second, add the passphrase for the private key we just imported, create the file `~/.sbt/0.13/pgp.sbt` and type (on a single line without a new line):
 
 ```
 pgpPassphrase := Some(Array('p', 'a', 's', 's', 'w', 'o', 'r', 'd'))
@@ -33,7 +39,7 @@ pgpPassphrase := Some(Array('p', 'a', 's', 's', 'w', 'o', 'r', 'd'))
 
 Substituting the `Passphrase` in 1Password under "gpg key sonatype snowplow" for the array of characters show here.
 
-Next, create the file `~/.sbt/0.13/sonatype.sbt` and type (without a new line at the bottom):
+Third, create the file `~/.sbt/0.13/sonatype.sbt` and type (without a new line at the bottom):
 
 ```
 credentials += Credentials("Sonatype Nexus Repository Manager",
