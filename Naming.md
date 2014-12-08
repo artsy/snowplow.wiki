@@ -1,4 +1,19 @@
+## Deployable Apps
+
 There are 4 deployable apps we use in snowplow as of Nov 27 2014, so naming can get confusing! Here is a guide to how things are named, and what things have names.
+
+### Summary
+
+Here is a table summarizing this section:
+
+| deployable apps        | source code folder                  | branch name                   | heroku app name                |
+|------------------------|-------------------------------------|-------------------------------|--------------------------------|
+| scala-stream-collector | 2-collectors/scala-stream-collector | scala-stream-collector-master | snowplow-stream-collector      |
+| scala-kinesis-enrich   | 3-enrich/scala-kinesis-enrich       | scala-kinesis-enrich-master   | snowplow-scala-kinesis-enrich  |
+| scala-common-enrich    | 3-enrich/scala-common-enrich        | scala-common-enrich-master    | On Sonatype not Heroku         |
+| kinesis-redshift-sink  | 4-storage/kinesis-redshift-sink     | kinesis-redshift-sink-master  | snowplow-kinesis-redshift-sink |
+
+
 
 ### What we deploy
 
@@ -40,7 +55,7 @@ Basically the grammar is `"#{app_name}-master"` for branches that will be deploy
 
 This code is hosted in a maven repository on Sonatype, [read more about its deployment here](https://github.com/artsy/snowplow/wiki/Deployment-Details).
 
-### Environment variables
+## Environment variables
 
 You'll notice in the myconf.conf files across the apps that there are env variables referenced with the ${NAME} syntax. The input/output variables like the names of where events go to/from are described in [The Event Flow in Detail](https://github.com/artsy/snowplow/wiki/The-Event-Flow-in-Detail).
 
