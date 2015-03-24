@@ -50,6 +50,7 @@ Basically the grammar is `"#{app_name}-master"` for branches that will be deploy
 - `snowplow-scala-kinesis-enrich`
 - The `scala-enrich-common` library is **not** on heroku
 - `snowplow-kinesis-redshift-sink`
+  - also `snowplw-redshft-snk-impression` which is dedicated to storing impressions from a dedicated kinesis stream into a dedicated redshift table
 
 #### `scala-enrich-common` exception
 
