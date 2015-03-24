@@ -6,13 +6,12 @@ There are 4 deployable apps we use in snowplow as of Nov 27 2014, so naming can 
 
 Here is a table summarizing this section:
 
-| deployable apps        | source code folder                  | branch name                   | heroku app name                |
-|------------------------|-------------------------------------|-------------------------------|--------------------------------|
-| scala-stream-collector | 2-collectors/scala-stream-collector | scala-stream-collector-master | snowplow-stream-collector      |
-| scala-kinesis-enrich   | 3-enrich/scala-kinesis-enrich       | scala-kinesis-enrich-master   | snowplow-scala-kinesis-enrich  |
-| scala-common-enrich    | 3-enrich/scala-common-enrich        | scala-common-enrich-master    | On Sonatype not Heroku         |
-| kinesis-redshift-sink  | 4-storage/kinesis-redshift-sink     | kinesis-redshift-sink-master  | snowplow-kinesis-redshift-sink |
-
+| deployable apps        | source code folder                  | branch name                   | heroku app name                                               |
+|------------------------|-------------------------------------|-------------------------------|---------------------------------------------------------------|
+| scala-stream-collector | 2-collectors/scala-stream-collector | scala-stream-collector-master | snowplow-stream-collector                                     |
+| scala-kinesis-enrich   | 3-enrich/scala-kinesis-enrich       | scala-kinesis-enrich-master   | snowplow-scala-kinesis-enrich                                 |
+| scala-common-enrich    | 3-enrich/scala-common-enrich        | scala-common-enrich-master    | On Sonatype not Heroku                                        |
+| kinesis-redshift-sink  | 4-storage/kinesis-redshift-sink     | kinesis-redshift-sink-master  | snowplow-kinesis-redshift-sink snowplw-redshft-snk-impression |
 
 
 ### What we deploy
