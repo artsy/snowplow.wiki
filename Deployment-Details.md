@@ -14,7 +14,7 @@ pgp is an encryption program, the [sbt plugin for pgp signing](http://www.scala-
 
 There is no installation for pgp, only for gpg. Install gpg with: `brew update && brew install gpg`
 
-Grab the 2 following keys off of Frank the Tank, and run:
+Grab the 2 following keys off of the "SecretKeys from Frank-The-Tank" secure note in 1Password, and run:
 
 ```
 gpg --import artsyit_sonatype_public.key
